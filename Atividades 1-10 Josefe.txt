@@ -1,0 +1,20 @@
+EX1: https://snack.expo.dev/@usercau/dados-pessoais
+
+EX2: https://snack.expo.dev/@usercau/contador
+
+EX3: https://snack.expo.dev/@usercau/multiplicacao
+
+EX4: https://snack.expo.dev/@usercau/combustivel
+
+EX5: https://snack.expo.dev/@usercau/calculo-imc
+
+EX6: https://snack.expo.dev/@usercau/numero-aleatorio
+
+EX7: https://snack.expo.dev/@usercau/anuncios
+
+EX8: https://snack.expo.dev/@usercau/vagasemprego
+
+EX9: https://snack.expo.dev/@usercau/vaga-flatlist
+
+EX10: https://snack.expo.dev/@usercau/abertura-bancaria
+
